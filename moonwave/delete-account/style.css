@@ -1,0 +1,287 @@
+/* Moonwave web account deletion: the app's calm indigo look (primary #5558FF, dark background #181A20). */
+
+:root {
+  color-scheme: light;
+  --primary: #5558ff;
+  --on-primary: #ffffff;
+  --background: #f1f2ff;
+  --surface: #ffffff;
+  --text: #212121;
+  --muted: #5f5b73;
+  --border: #d4d5ec;
+  --danger: #c62828;
+  --on-danger: #ffffff;
+  --error: #b3261e;
+  --ok: #2e7d32;
+  --focus: #5558ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --primary: #7b7eff;
+    --on-primary: #10112b;
+    --background: #181a20;
+    --surface: #1f222a;
+    --text: #f5f5f7;
+    --muted: #b5b3c6;
+    --border: #35383f;
+    --danger: #f75555;
+    --on-danger: #1a0505;
+    --error: #ff8a80;
+    --ok: #81c784;
+    --focus: #9c9eff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: var(--background);
+  color: var(--text);
+  font: 16px/1.5 Urbanist, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", "Hiragino Sans", "Noto Sans JP",
+    Helvetica, Arial, sans-serif;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.top {
+  max-width: 480px;
+  margin: 8px auto 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.language {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.card {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 32px 24px;
+  background: var(--surface);
+  border-radius: 16px;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 24px;
+  line-height: 1.3;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+.step-of,
+.muted {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.step-of {
+  margin-bottom: 24px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+select {
+  font: inherit;
+  color: var(--text);
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+input {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+}
+
+input[aria-invalid="true"] {
+  border-color: var(--error);
+}
+
+input.code {
+  font-size: 24px;
+  letter-spacing: 6px;
+  text-align: center;
+}
+
+select {
+  min-height: 40px;
+  padding: 6px 10px;
+}
+
+button {
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+form button {
+  margin-top: 8px;
+}
+
+.primary {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.danger {
+  background: var(--danger);
+  color: var(--on-danger);
+}
+
+.secondary {
+  background: transparent;
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.link {
+  background: none;
+  color: var(--primary);
+  padding: 8px 4px;
+  min-height: 44px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin-top: 12px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.deleted {
+  margin: 0 0 16px;
+  padding-inline-start: 20px;
+}
+
+.deleted li + li {
+  margin-top: 6px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+[tabindex="-1"]:focus {
+  outline: none;
+}
+
+.status {
+  min-height: 1.5em;
+  margin: 20px 0 0;
+}
+
+.status:empty {
+  margin: 0;
+}
+
+.status.is-error {
+  color: var(--error);
+  font-weight: 600;
+}
+
+.status.is-ok {
+  color: var(--ok);
+}
+
+.is-loading::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  margin-inline-end: 8px;
+  vertical-align: -0.15em;
+  border: 2px solid currentColor;
+  border-inline-end-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-loading::before {
+    animation: none;
+  }
+}
+
+@media (min-width: 520px) {
+  body {
+    padding: 32px 16px;
+  }
+
+  .actions {
+    flex-direction: row-reverse;
+    justify-content: flex-start;
+  }
+}

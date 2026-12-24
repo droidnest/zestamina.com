@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<!--
+  Moonwave web account deletion (Google Play's deletion link; docs/release/play-console.md § 11).
+  Served by GitHub Pages from web/ (.github/workflows/pages.yml). Static: no build step, no third-party script.
+  flow.js holds the flow and the strings, ui.js the DOM wiring, config.js (written at deploy time) the Supabase URL and
+  publishable key. The English text below is replaced by ui.js in the visitor's language.
+-->
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https:; base-uri 'none'; form-action 'none'">
+  <title>Delete your Moonwave account</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="ui.js"></script>
+</head>
+<body>
+  <header class="top">
+    <span class="brand" dir="ltr" lang="en">Moonwave</span>
+    <div class="language">
+      <label for="lang" data-i18n="language">Language</label>
+      <select id="lang"></select>
+    </div>
+  </header>
+
+  <main class="card">
+    <h1 data-i18n="pageTitle">Delete your Moonwave account</h1>
+    <p id="step-of" class="step-of" hidden></p>
+
+    <noscript>
+      <p class="status is-error">This page needs JavaScript. You can also delete your account in the Moonwave app:
+        Account → Account &amp; Security → Delete Account.</p>
+    </noscript>
+
+    <section id="step-email" aria-labelledby="intro">
+      <p id="intro" data-i18n="intro" tabindex="-1">If you no longer have the app, you can delete your account here.</p>
+      <form id="email-form" novalidate>
+        <label for="email" data-i18n="emailLabel">Email address</label>
+        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" spellcheck="false"
+               autocapitalize="off" maxlength="254" required aria-describedby="status" dir="ltr">
+        <button id="email-submit" type="submit" class="primary" data-i18n="sendCode">Send code</button>
+      </form>
+    </section>
+
+    <section id="step-code" aria-labelledby="code-title" hidden>
+      <h2 id="code-title" data-i18n="codeTitle" tabindex="-1">Enter your code</h2>
+      <p id="code-for" class="muted"></p>
+      <form id="code-form" novalidate>
+        <label for="code" data-i18n="codeLabel">6-digit code</label>
+        <input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="12"
+               spellcheck="false" required aria-describedby="status" dir="ltr" class="code">
+        <button id="code-submit" type="submit" class="primary" data-i18n="verify">Continue</button>
+      </form>
+      <div class="links">
+        <button id="resend" type="button" class="link" data-i18n="resend">Send a new code</button>
+        <button id="change-email" type="button" class="link" data-i18n="changeEmail">Use another address</button>
+      </div>
+    </section>
+
+    <section id="step-confirm" aria-labelledby="confirm-title" hidden>
+      <h2 id="confirm-title" data-i18n="confirmTitle" tabindex="-1">Delete your account?</h2>
+      <p data-i18n="confirmIntro">This permanently deletes your Moonwave account. It can’t be undone. We delete:</p>
+      <ul class="deleted">
+        <li data-i18n="itemAccount">Your account and profile</li>
+        <li data-i18n="itemSettings">Your settings</li>
+        <li data-i18n="itemNights">Your backed-up nights</li>
+        <li data-i18n="itemPremium">Your Premium renewal is cancelled.</li>
+      </ul>
+      <p class="muted" data-i18n="deviceNote">Nights stored only on your phone stay there until you delete the app.</p>
+      <div class="actions">
+        <button id="delete" type="button" class="danger" data-i18n="deleteButton">Delete my account</button>
+        <button id="keep" type="button" class="secondary" data-i18n="keep">Keep my account</button>
+      </div>
+    </section>
+
+    <section id="step-done" aria-labelledby="done-title" hidden>
+      <h2 id="done-title" data-i18n="doneTitle" tabindex="-1">Your account is deleted</h2>
+      <p data-i18n="doneBody">Your Moonwave account and the data stored on our servers are deleted.</p>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite" aria-atomic="true"></p>
+  </main>
+</body>
+</html>
