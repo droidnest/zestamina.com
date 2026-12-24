@@ -12,22 +12,43 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'none'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="description" content="Zestamina makes Moonwave, a sleep app for Android and iPhone.">
+  <meta name="theme-color" content="#f4f4ff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#181a20" media="(prefers-color-scheme: dark)">
   <title>Zestamina</title>
-  <link rel="icon" href="data:,">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <main>
-    <h1>Zestamina</h1>
-    <p>We make Moonwave, a sleep app for Android and iPhone.</p>
-    <h2 id="moonwave">Moonwave</h2>
-    <ul aria-labelledby="moonwave">
-      <li><a href="/moonwave/contact/">Contact us</a></li>
-      <li><a href="/moonwave/privacy/">Privacy policy</a></li>
-      <li><a href="/moonwave/terms/">Terms of use</a></li>
-    </ul>
-    <h2 id="support">Support</h2>
-    <p><a href="mailto:support@zestamina.com">support@zestamina.com</a></p>
+    <header class="hero">
+      <img class="mark" src="/assets/favicon.svg" alt="" width="56" height="56">
+      <h1>Zestamina</h1>
+      <p class="lead">We make Moonwave, a sleep app for Android and iPhone.</p>
+    </header>
+
+    <section class="card" aria-labelledby="moonwave">
+      <div class="app">
+        <img class="app-icon" src="/assets/moonwave.svg" alt="" width="64" height="64">
+        <div>
+          <h2 id="moonwave">Moonwave</h2>
+          <p class="muted">Sleep app for Android and iPhone</p>
+        </div>
+      </div>
+      <ul class="tiles">
+        <li><a href="/moonwave/contact/">Contact us</a></li>
+        <li><a href="/moonwave/privacy/">Privacy policy</a></li>
+        <li><a href="/moonwave/terms/">Terms of use</a></li>
+        <li><a href="/moonwave/delete-account/">Delete your account</a></li>
+      </ul>
+    </section>
+
+    <section class="card support" aria-labelledby="support">
+      <div>
+        <h2 id="support">Support</h2>
+        <p class="muted">For a question, a problem or your data, write to us.</p>
+      </div>
+      <a class="button" href="mailto:support@zestamina.com">support@zestamina.com</a>
+    </section>
   </main>
   <footer>© Zestamina</footer>
 </body>
