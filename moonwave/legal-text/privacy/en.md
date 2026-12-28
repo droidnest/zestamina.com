@@ -1,7 +1,7 @@
 ---
 document: privacy
-version: 1.0
-updated: 2026-12-23
+version: 1.1
+updated: 2026-12-27
 status: final
 ---
 # Privacy Policy
@@ -27,6 +27,8 @@ Moonwave uses the microphone and the phone's sensors only during a night that yo
 Sleep recordings are on unless you turn them off. Moonwave then keeps short clips of the sounds it hears in the night, such as snoring or coughing. Talking is kept only if you turn on Include talking. The clips are encrypted and stored on your phone only. They are never sent to us, never part of night backup and never copied by the phone's own backup. They are deleted after the period you choose in Sleep settings (7, 30 or 90 days). You can turn recordings off in Sleep settings, delete them all, or withdraw your consent, at any time.
 
 ## 4. Phone use after bedtime
+This part applies to Android only; on iPhone, Moonwave does not count phone use.
+
 During a night you start, Moonwave counts each time you unlock your phone and how long the screen stays on afterwards. It never records which apps you use or what is on the screen. These counts stay on your phone and are not part of night backup. You can turn this off in Sleep settings ("Phone use after bedtime"); when it is off, nothing is counted.
 
 ## 5. What we keep on our servers
@@ -41,7 +43,7 @@ You can use Moonwave without an account. When you create one, we keep:
 This data is hosted by Supabase in the European Union.
 
 ## 6. Night backup
-Night backup comes with Premium. When it is on, each night is copied to our servers so you can get it back on a new phone. A backed-up night includes its times and time zone, the bedtime and alarm you planned, how it ended, its sleep stages and score, the sounds heard (their type, time and loudness, but never the audio), and your morning check-in with its tags.
+Night backup needs an account and comes with Premium. While Premium is not on sale, every account has it. When it is on, each night is copied to our servers so you can get it back on a new phone. A backed-up night includes its times and time zone, the bedtime and alarm you planned, how it ended, its sleep stages and score, the sounds heard (their type, time and loudness, but never the audio), and your morning check-in with its tags.
 
 These are never backed up: sleep recordings, phone use after bedtime, and the Noise and Phone in bed tags.
 
@@ -51,12 +53,16 @@ You can sign in with an email address and a password, with Google, or with Apple
 On Android, Moonwave keeps your sign-in in Google's Block Store so that you stay signed in after reinstalling the app. Google backs it up to your Google account only when it can be end-to-end encrypted.
 
 ## 8. Purchases
-Premium is bought through Google Play or the App Store. They handle the payment; we never see your card details. To give you Premium, we receive and keep the purchase token, the product, the plan, its state, whether it is a trial, whether it renews and when it ends. To manage the subscription, we may ask Google Play or the App Store about it, for example to cancel the renewal when you delete your account.
+Premium is bought through Google Play or the App Store. They handle the payment; we never see your card details. To give you Premium, we receive and keep the purchase token, the product, the plan, its state, whether it is a trial, whether it renews and when it ends. To manage the subscription, we may ask Google Play or the App Store about it. When you delete your account, we ask Google Play to cancel the renewal. We cannot cancel a subscription bought in the App Store: you cancel it in your Apple Account settings.
 
-## 9. Health Connect
+## 9. Health Connect and Apple Health
 On Android, if you connect Health Connect from Sleep settings, Moonwave writes each night you finish to Health Connect: its start and end times and its sleep stages. If you choose, it also adds the nights you tracked before. Nothing is written unless you connect it, and Moonwave does not read anything from Health Connect. This data goes from Moonwave to Health Connect on your phone; it is not sent to our servers and is not used for advertising.
 
 You can disconnect Moonwave, or delete the records it wrote, in Health Connect at any time. Disconnecting, signing out or deleting your Moonwave account does not delete records that are already in Health Connect.
+
+On iPhone, if you turn on Save to Apple Health in Sleep settings and allow it, Moonwave writes each night you finish from then on to Apple Health: your time in bed, when you were asleep or awake, and your sleep stages when they can be told apart. Nothing is written unless you turn it on, and Moonwave does not read anything from Apple Health. This data goes from Moonwave to Apple Health on your phone; it is not sent to our servers and is not used for advertising. Your own Apple settings decide whether Apple Health syncs it with iCloud.
+
+You can turn this off in Sleep settings, or remove Moonwave's access and delete the records it wrote in the Health app, at any time. Turning it off, signing out or deleting your Moonwave account does not delete records that are already in Apple Health.
 
 ## 10. Analytics and crash reports
 Both can be changed at any time in Account → Data & Analytics.
@@ -66,7 +72,7 @@ Both can be changed at any time in Account → Data & Analytics.
 ## 11. Who processes your data for us
 We use these providers, only to run Moonwave:
 - Supabase: hosting of accounts, settings, subscriptions and night backup, in the European Union.
-- Google: sign-in with Google, Google Play billing, Block Store and crash reports (Firebase Crashlytics).
+- Google: sign-in with Google, Google Play billing, Block Store, crash reports (Firebase Crashlytics) and, on iPhone, notifications (Firebase Cloud Messaging).
 - Apple: sign-in with Apple and App Store billing.
 - PostHog: usage analytics in the European Union, unless you turn them off.
 
@@ -80,10 +86,10 @@ We use these providers, only to run Moonwave:
 - **Your account, settings, purchases and night backup:** contract (we need this data to give you the service you asked for).
 - **The microphone and sleep recordings:** your consent, given when you allow the microphone and start a night. You can turn recordings off or withdraw your consent at any time.
 - **Usage analytics and crash reports:** our legitimate interest in improving the app and keeping it working; you can turn each of them off.
-- **Health data:** your explicit consent, given when you start a night or connect Health Connect. You can withdraw it at any time.
+- **Health data:** your explicit consent, given when you start a night, connect Health Connect or turn on Save to Apple Health. You can withdraw it at any time.
 
 ## 14. Retention and deletion
-We keep your account data while your account exists. You can delete your account in the app (Account → Account & Security → Delete account). The data we keep about you on our servers, including your backed-up nights, is then deleted, and a Premium renewal is cancelled. Copies in our hosting provider's backups are erased when those backups expire.
+We keep your account data while your account exists. You can delete your account in the app (Account → Account & Security → Delete account). The data we keep about you on our servers, including your backed-up nights, is then deleted. If you signed in with Apple, we also ask Apple to end Moonwave's access. A Premium renewal in Google Play is cancelled; a subscription bought in the App Store is not, so cancel it in your Apple Account settings. Copies in our hosting provider's backups are erased when those backups expire.
 
 If you no longer have the app, you can delete your account on the web: https://zestamina.com/moonwave/delete-account/
 

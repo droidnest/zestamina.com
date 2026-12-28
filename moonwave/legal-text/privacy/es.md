@@ -1,7 +1,7 @@
 ---
 document: privacy
-version: 1.0
-updated: 2026-12-23
+version: 1.1
+updated: 2026-12-27
 status: final
 ---
 # Política de privacidad
@@ -27,6 +27,8 @@ Moonwave usa el micrófono y los sensores del teléfono solo durante una noche q
 Las grabaciones del sueño están activadas salvo que las desactives. Moonwave guarda entonces clips cortos de los sonidos que detecta durante la noche, como ronquidos o tos. El habla solo se guarda si activas «Incluir el habla». Los clips se cifran y se guardan solo en tu teléfono. Nunca se nos envían, nunca forman parte de la copia de seguridad de noches y nunca los copia la copia de seguridad del propio teléfono. Se eliminan pasado el plazo que elijas en Ajustes de sueño (7, 30 o 90 días). Puedes desactivar las grabaciones en Ajustes de sueño, eliminarlas todas, o retirar tu consentimiento, en cualquier momento.
 
 ## 4. Uso del móvil después de acostarte
+Este apartado se aplica solo a Android; en iPhone, Moonwave no cuenta el uso del móvil.
+
 Durante una noche que tú inicias, Moonwave cuenta cada vez que desbloqueas el teléfono y cuánto tiempo permanece encendida la pantalla después. Nunca registra qué aplicaciones usas ni lo que hay en la pantalla. Estos recuentos se quedan en tu teléfono y no forman parte de la copia de seguridad de noches. Puedes desactivar esta función en Ajustes de sueño («Uso del móvil después de acostarte»); cuando está desactivada, no se cuenta nada.
 
 ## 5. Lo que guardamos en nuestros servidores
@@ -41,7 +43,7 @@ Puedes usar Moonwave sin cuenta. Cuando creas una, guardamos:
 Estos datos están alojados en Supabase, en la Unión Europea.
 
 ## 6. Copia de seguridad de noches
-La copia de seguridad de noches se incluye con Premium. Cuando está activada, cada noche se copia en nuestros servidores para que puedas recuperarla en un teléfono nuevo. Una noche con copia de seguridad incluye sus horarios y su zona horaria, la hora de dormir y la alarma que planeaste, cómo terminó, sus fases del sueño y su puntuación, los sonidos detectados (su tipo, hora e intensidad, pero nunca el audio) y tu registro de la mañana con sus etiquetas.
+La copia de seguridad de noches requiere una cuenta y se incluye con Premium. Mientras Premium no esté a la venta, todas las cuentas la tienen. Cuando está activada, cada noche se copia en nuestros servidores para que puedas recuperarla en un teléfono nuevo. Una noche con copia de seguridad incluye sus horarios y su zona horaria, la hora de dormir y la alarma que planeaste, cómo terminó, sus fases del sueño y su puntuación, los sonidos detectados (su tipo, hora e intensidad, pero nunca el audio) y tu registro de la mañana con sus etiquetas.
 
 Nunca se incluyen en la copia de seguridad: las grabaciones del sueño, el uso del móvil después de acostarte y las etiquetas Ruido y Móvil en la cama.
 
@@ -51,12 +53,16 @@ Puedes iniciar sesión con una dirección de correo electrónico y una contrase�
 En Android, Moonwave guarda tu sesión en Block Store de Google para que sigas con la sesión iniciada después de reinstalar la aplicación. Google la copia en tu cuenta de Google solo cuando puede cifrarse de extremo a extremo.
 
 ## 8. Compras
-Premium se compra a través de Google Play o del App Store. Ellos gestionan el pago; nosotros nunca vemos los datos de tu tarjeta. Para darte Premium, recibimos y guardamos el token de compra, el producto, el plan, su estado, si es una prueba, si se renueva y cuándo termina. Para gestionar la suscripción, podemos consultar a Google Play o al App Store sobre ella, por ejemplo, para cancelar la renovación cuando eliminas tu cuenta.
+Premium se compra a través de Google Play o del App Store. Ellos gestionan el pago; nosotros nunca vemos los datos de tu tarjeta. Para darte Premium, recibimos y guardamos el token de compra, el producto, el plan, su estado, si es una prueba, si se renueva y cuándo termina. Para gestionar la suscripción, podemos consultar a Google Play o al App Store sobre ella. Cuando eliminas tu cuenta, pedimos a Google Play que cancele la renovación. No podemos cancelar una suscripción comprada en el App Store: la cancelas tú en los ajustes de tu cuenta de Apple.
 
-## 9. Health Connect
+## 9. Health Connect y Salud de Apple
 En Android, si conectas Health Connect desde Ajustes de sueño, Moonwave escribe en Health Connect cada noche que terminas: sus horas de inicio y de fin y sus fases del sueño. Si lo eliges, también añade las noches que registraste antes. No se escribe nada a menos que lo conectes, y Moonwave no lee nada de Health Connect. Estos datos van de Moonwave a Health Connect en tu teléfono; no se envían a nuestros servidores ni se usan con fines publicitarios.
 
 Puedes desconectar Moonwave, o eliminar los registros que escribió, en Health Connect en cualquier momento. Desconectarlo, cerrar sesión o eliminar tu cuenta de Moonwave no elimina los registros que ya están en Health Connect.
+
+En iPhone, si activas «Guardar en Salud» en Ajustes de sueño y lo permites, Moonwave escribe en la app Salud de Apple cada noche que terminas a partir de ese momento: tu tiempo en la cama, cuándo dormías o estabas despierto y tus fases del sueño cuando se pueden distinguir. No se escribe nada a menos que lo actives, y Moonwave no lee nada de Salud. Estos datos van de Moonwave a Salud en tu teléfono; no se envían a nuestros servidores ni se usan con fines publicitarios. Tus propios ajustes de Apple deciden si Salud los sincroniza con iCloud.
+
+Puedes desactivarlo en Ajustes de sueño, o quitar el acceso de Moonwave y eliminar los registros que escribió en la app Salud, en cualquier momento. Desactivarlo, cerrar sesión o eliminar tu cuenta de Moonwave no elimina los registros que ya están en Salud.
 
 ## 10. Análisis e informes de errores
 Puedes cambiar ambos en cualquier momento en Cuenta → Datos y análisis.
@@ -66,7 +72,7 @@ Puedes cambiar ambos en cualquier momento en Cuenta → Datos y análisis.
 ## 11. Quién trata tus datos por cuenta nuestra
 Usamos estos proveedores, solo para que Moonwave funcione:
 - Supabase: alojamiento de cuentas, ajustes, suscripciones y copia de seguridad de noches, en la Unión Europea.
-- Google: inicio de sesión con Google, facturación de Google Play, Block Store e informes de errores (Firebase Crashlytics).
+- Google: inicio de sesión con Google, facturación de Google Play, Block Store, informes de errores (Firebase Crashlytics) y, en iPhone, notificaciones (Firebase Cloud Messaging).
 - Apple: inicio de sesión con Apple y facturación del App Store.
 - PostHog: análisis de uso en la Unión Europea, a menos que lo desactives.
 
@@ -80,10 +86,10 @@ Usamos estos proveedores, solo para que Moonwave funcione:
 - **Tu cuenta, tus ajustes, tus compras y la copia de seguridad de noches:** contrato (necesitamos estos datos para prestarte el servicio que pediste).
 - **El micrófono y las grabaciones del sueño:** tu consentimiento, que das cuando permites el micrófono e inicias una noche. Puedes desactivar las grabaciones o retirar tu consentimiento en cualquier momento.
 - **El análisis de uso y los informes de errores:** nuestro interés legítimo en mejorar la aplicación y en que siga funcionando; puedes desactivar cada uno de ellos.
-- **Los datos de salud:** tu consentimiento explícito, que das cuando inicias una noche o conectas Health Connect. Puedes retirarlo en cualquier momento.
+- **Los datos de salud:** tu consentimiento explícito, que das cuando inicias una noche, conectas Health Connect o activas «Guardar en Salud». Puedes retirarlo en cualquier momento.
 
 ## 14. Conservación y eliminación
-Conservamos los datos de tu cuenta mientras tu cuenta exista. Puedes eliminar tu cuenta en la aplicación (Cuenta → Cuenta y seguridad → Eliminar cuenta). Entonces se eliminan los datos que guardamos sobre ti en nuestros servidores, incluidas tus noches con copia de seguridad, y se cancela la renovación de Premium. Las copias que haya en las copias de seguridad de nuestro proveedor de alojamiento se borran cuando esas copias caducan.
+Conservamos los datos de tu cuenta mientras tu cuenta exista. Puedes eliminar tu cuenta en la aplicación (Cuenta → Cuenta y seguridad → Eliminar cuenta). Entonces se eliminan los datos que guardamos sobre ti en nuestros servidores, incluidas tus noches con copia de seguridad. Si iniciaste sesión con Apple, también pedimos a Apple que ponga fin al acceso de Moonwave. La renovación de Premium en Google Play se cancela; una suscripción comprada en el App Store no, así que cancélala en los ajustes de tu cuenta de Apple. Las copias que haya en las copias de seguridad de nuestro proveedor de alojamiento se borran cuando esas copias caducan.
 
 Si ya no tienes la aplicación, puedes eliminar tu cuenta en la web: https://zestamina.com/moonwave/delete-account/
 
